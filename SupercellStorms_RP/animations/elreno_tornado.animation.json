@@ -1,0 +1,15 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "spin": {
+      "loop": true,
+      "anim_time_update": "query.anim_time + query.delta_time * 2.5",
+      "bones": {
+        "wedge": { "rotation": [0, "query.anim_time * 180", 0] },
+        "body": { "rotation": [0, "query.anim_time * 240", 0] },
+        "column": { "rotation": [0, "query.anim_time * 300", 0] },
+        "neck": { "rotation": [0, "query.anim_time * 360", 0] }
+      }
+    }
+  }
+}

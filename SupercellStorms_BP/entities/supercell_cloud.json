@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "stormfx:supercell_cloud",
+      "is_spawnable": true,
+      "is_summonable": true
+    },
+    "components": {
+      "minecraft:type_family": { "family": ["stormfx", "inanimate"] },
+      "minecraft:collision_box": { "width": 48, "height": 20 },
+      "minecraft:health": { "value": 500, "max": 500 },
+      "minecraft:knockback_resistance": { "value": 1.0 },
+      "minecraft:physics": {},
+      "minecraft:pushable": { "is_pushable": false, "is_pushable_by_piston": true },
+      "minecraft:nameable": {},
+      "minecraft:conditional_bandwidth_optimization": {}
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:geometry": [
+    {
+      "description": { "identifier": "geometry.stormfx.supercell_cloud", "texture_width": 64, "texture_height": 64, "visible_bounds_width": 96, "visible_bounds_height": 48, "visible_bounds_offset": [0, 12, 0] },
+      "bones": [
+        { "name": "base", "pivot": [0, 0, 0], "cubes": [ { "origin": [-48, 0, -48], "size": [96, 6, 96], "uv": [0, 0] } ] },
+        { "name": "mid", "parent": "base", "pivot": [0, 6, 0], "cubes": [ { "origin": [-32, 6, -32], "size": [64, 8, 64], "uv": [0, 6] } ] },
+        { "name": "top", "parent": "mid", "pivot": [0, 14, 0], "cubes": [ { "origin": [-20, 14, -20], "size": [40, 8, 40], "uv": [0, 14] } ] },
+        { "name": "anvil", "parent": "top", "pivot": [0, 22, 0], "cubes": [ { "origin": [-28, 22, -10], "size": [56, 3, 20], "uv": [0, 22] } ] }
+      ]
+    }
+  ]
+}

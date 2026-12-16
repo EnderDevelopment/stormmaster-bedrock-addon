@@ -1,0 +1,14 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:geometry": [
+    {
+      "description": { "identifier": "geometry.stormfx.elreno_tornado", "texture_width": 32, "texture_height": 64, "visible_bounds_width": 48, "visible_bounds_height": 128, "visible_bounds_offset": [0, 30, 0] },
+      "bones": [
+        { "name": "wedge", "pivot": [0, 0, 0], "cubes": [ { "origin": [-22, 0, -22], "size": [44, 26, 44], "uv": [0, 0] } ] },
+        { "name": "body", "parent": "wedge", "pivot": [0, 26, 0], "cubes": [ { "origin": [-14, 26, -14], "size": [28, 30, 28], "uv": [0, 26] } ] },
+        { "name": "column", "parent": "body", "pivot": [0, 56, 0], "cubes": [ { "origin": [-8, 56, -8], "size": [16, 26, 16], "uv": [0, 56] } ] },
+        { "name": "neck", "parent": "column", "pivot": [0, 82, 0], "cubes": [ { "origin": [-4, 82, -4], "size": [8, 12, 8], "uv": [0, 82] } ] }
+      ]
+    }
+  ]
+}

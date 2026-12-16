@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "stormfx:elreno_tornado",
+      "is_spawnable": true,
+      "is_summonable": true
+    },
+    "components": {
+      "minecraft:type_family": { "family": ["stormfx", "inanimate", "tornado"] },
+      "minecraft:collision_box": { "width": 8, "height": 60 },
+      "minecraft:health": { "value": 1000, "max": 1000 },
+      "minecraft:knockback_resistance": { "value": 1.0 },
+      "minecraft:physics": {},
+      "minecraft:pushable": { "is_pushable": false, "is_pushable_by_piston": true },
+      "minecraft:nameable": {},
+      "minecraft:conditional_bandwidth_optimization": {}
+    }
+  }
+}

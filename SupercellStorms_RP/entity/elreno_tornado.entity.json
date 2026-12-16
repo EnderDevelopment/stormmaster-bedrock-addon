@@ -1,0 +1,14 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "stormfx:elreno_tornado",
+      "materials": { "default": "entity_alphablend" },
+      "textures": { "default": "textures/entity/elreno_tornado" },
+      "geometry": { "default": "geometry.stormfx.elreno_tornado" },
+      "animations": { "spin": "animation.stormfx.spin" },
+      "scripts": { "animate": ["spin"] },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}
